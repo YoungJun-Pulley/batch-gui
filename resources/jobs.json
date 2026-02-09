@@ -1,0 +1,29 @@
+{
+  "profiles": [
+    "staging",
+    "production"
+  ],
+  "jobs": [
+    {
+      "name": "integrated-bulk-save-job",
+      "displayName": "통합 일괄 저장 작업",
+      "description": "학생 정보를 엑셀 파일에서 읽어 일괄 저장합니다",
+      "parameters": [
+        {
+          "name": "fileName",
+          "type": "string",
+          "required": true,
+          "label": "파일 경로",
+          "description": "S3에 저장된 엑셀 파일 경로 (예: bulk/integrated/학생_등록_템플릿_v2.xlsx)"
+        },
+        {
+          "name": "hthtUniversityId",
+          "type": "number",
+          "required": true,
+          "label": "대학교 ID",
+          "description": "처리할 대학교의 고유 ID"
+        }
+      ]
+    }
+  ]
+}
